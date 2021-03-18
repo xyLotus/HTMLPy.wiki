@@ -1,4 +1,3 @@
-# How it should look like? 
 Simple, you first need to import the libary and it's classes. (`from HTMLPy import Framework, FileStream`)
 <br />
 <br />
