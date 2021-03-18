@@ -2,7 +2,7 @@
 Simple, you first need to import the libary and it's classes. (`from HTMLPy import Framework, FileStream`)
 <br />
 <br />
-After you did that you'll need to create an instance of the Framework and FileStream class. (`framework = Framework(); fstream = FileStream()`), <br />
+After you did that you'll need to create an instance of the Framework and FileStream class. <br /> (`framework = Framework(); fstream = FileStream()`), <br />
 now you should defenetly open an already existing file or create a new one. (`fstream.open(file)` or `fstream.new(file)`) 
 <br />
 <br />
