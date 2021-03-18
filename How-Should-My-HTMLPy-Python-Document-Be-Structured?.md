@@ -16,4 +16,4 @@ Now you can go off and let your creativity do the rest, you may ask how; and tha
 * code()           - text, color
 * table()          - headers: list, cells: list, width: int
 <br />
-The last thing you'll have to do now is save the document, you can simply do this by using the finish command also belonging to the FileStream() class.
+The last thing you'll have to do now is save the document, you can simply do this by using the finish command also belonging to the FileStream() class. (`fstream.finish()`)
